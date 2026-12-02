@@ -1,0 +1,17 @@
+# Streamlit theme for PitchSense AI.
+# This hidden folder must sit NEXT TO app.py (run `streamlit run app.py` from the project folder).
+# Sliders / radio buttons turning green confirms the file is being read.
+
+[theme]
+primaryColor = "#10B981"
+font = "sans serif"
+
+[theme.light]
+backgroundColor = "#F6F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+
+[theme.dark]
+backgroundColor = "#0B0F19"
+secondaryBackgroundColor = "#111827"
+textColor = "#E5E7EB"
